@@ -1,0 +1,22 @@
+{
+  "name": "talatinda",
+  "version": "1.0.0",
+  "description": "TalaTinda: Sari-Sari Store Inventory and Credit (Utang) Ledger",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "seed": "node database/seed.js",
+    "test": "jest"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": { "testEnvironment": "node" }
+}
